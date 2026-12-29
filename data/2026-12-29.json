@@ -2,7 +2,7 @@
   "date": "2026-12-29",
   "repos": {
     "fulcrum": {
-      "total": 2315,
+      "total": 2316,
       "releases": [
         {
           "tag": "v0.20.2",
@@ -1792,7 +1792,7 @@
           "tag": "v0.14.0",
           "published": "2026-10-26T18:44:36Z",
           "prerelease": false,
-          "downloads": 280,
+          "downloads": 281,
           "assets": [
             {
               "name": "fulcrum-0.14.0-20-linux-aarch64.rpm",
@@ -1851,7 +1851,7 @@
             },
             {
               "name": "fulcrum-0.14.0-macos-arm64.zip",
-              "count": 69,
+              "count": 70,
               "alias": false
             },
             {
@@ -9543,7 +9543,7 @@
       ]
     },
     "publy": {
-      "total": 329,
+      "total": 330,
       "releases": [
         {
           "tag": "server-v0.2.9",
@@ -9598,11 +9598,11 @@
           "tag": "0.8.11",
           "published": "2026-12-21T14:10:16Z",
           "prerelease": false,
-          "downloads": 48,
+          "downloads": 49,
           "assets": [
             {
               "name": "main.js",
-              "count": 30,
+              "count": 31,
               "alias": true
             },
             {
